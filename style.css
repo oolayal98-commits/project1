@@ -1,0 +1,108 @@
+/* الخلفية */
+body {
+    margin: 0;
+    padding: 0;
+    background: url('images/bg.png') no-repeat center center fixed;
+background-size: cover;
+
+    font-family: Tahoma, Arial, sans-serif;
+    direction: rtl;
+    color: #fff;
+}
+
+
+/* صندوق تسجيل الدخول */
+.box {
+    width: 380px;
+    margin: 80px auto;
+    background: rgba(0, 0, 0, 0.55);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+}
+
+/* الشعار */
+.logo {
+    width: 140px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 10px rgba(255,255,255,0.7));
+}
+
+/* الحقول */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #3a4a6a;
+    background: rgba(0,0,0,0.4);
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #6eaaff;
+    box-shadow: 0 0 10px rgba(110,170,255,0.6);
+}
+
+/* زر أزرق قمري */
+.btn-blue {
+    display: block;
+    width: 85%;
+    margin: 15px auto;     /* ← هنا المسافة الحقيقية */
+    padding: 14px;
+    background: linear-gradient(180deg, #4a90e2, #357ABD);
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    text-decoration: none;
+}
+
+
+.btn-blue:hover {
+    background: linear-gradient(180deg, #6bb3ff, #4a90e2);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.5);
+}
+
+.btn-blue:active {
+    transform: scale(0.97);
+}
+
+/* رابط صغير */
+.small-link {
+    color: #6bb3ff;
+    text-decoration: none;
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* أنيميشن */
+.fade-in {
+    animation: fade 0.8s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(15px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.center-box {
+    width: 700px;              /* وسّعته كثير */
+    margin: 220px auto;        /* نازل تحت */
+    padding: 55px 35px;        /* مساحة داخلية أكبر */
+    background: rgba(0,0,0,0.55);
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 35px rgba(0,0,0,0.45);
+}
